@@ -89,6 +89,7 @@ VS Code
 ---
 
 ## 📂 Project Structure
+
 she-leads-finance
 │
 ├── public
